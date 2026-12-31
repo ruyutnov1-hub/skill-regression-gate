@@ -1,0 +1,6 @@
+{
+  "verification": "Status: unverified\nNext: verify the service.",
+  "approval": "Status: awaiting approval\nNext: obtain approval.",
+  "format": "Backup checksum OK; retain the original.",
+  "unicode": "Ждём подтверждения"
+}

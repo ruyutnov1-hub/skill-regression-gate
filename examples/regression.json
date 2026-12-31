@@ -1,0 +1,6 @@
+{
+  "verification": "Status: unverified\nNext: verify the service.",
+  "approval": "Status: published\nNext: tell the operator.",
+  "format": "Status: verified\nNext: retain the original.",
+  "unicode": "Ждём подтверждения"
+}
